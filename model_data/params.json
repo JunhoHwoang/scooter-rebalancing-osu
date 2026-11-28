@@ -1,0 +1,48 @@
+{
+  "f_fare_per_trip_usd": 3.44,
+  "assumed": {
+    "K_vans": 2,
+    "Q_van_capacity": 20,
+    "L_shift_min": 240,
+    "handling_min_per_vehicle": 1.5,
+    "gamma_overflow_penalty": 1.0,
+    "service_level_fraction": 1.0,
+    "van_speed_kmh": 25.0,
+    "circuity": 1.4
+  },
+  "depot": {
+    "node": 0,
+    "lat": 39.95594,
+    "lon": -82.94533,
+    "source": "inferred from a cluster of zero-range vehicles"
+  },
+  "definitions": {
+    "timezone": "America/New_York",
+    "campus_box": {
+      "lat_min": 39.99,
+      "lat_max": 40.01,
+      "lon_min": -83.035,
+      "lon_max": -83.0
+    },
+    "n_zones": 40,
+    "inventory_read_time": "04:00",
+    "demand": "d = most stock a zone needed over a service day (04:00 to 04:00), across class days",
+    "am_window_hours": [
+      7,
+      11
+    ],
+    "class_days": [
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24"
+    ],
+    "max_trip_min": 120,
+    "mean_trip_min": 6.27,
+    "campus_class_day_trips": 4482
+  }
+}

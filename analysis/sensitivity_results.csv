@@ -1,0 +1,40 @@
+instance,parameter,value,base,short_before,short_after,lost_fares,proven_optimal
+class day,K,1,2,12,0,0.00,True
+class day,K,2,2,12,0,0.00,True
+class day,K,3,2,12,0,0.00,True
+class day,K,4,2,12,0,0.00,True
+class day,Q,10,20,12,0,0.00,True
+class day,Q,20,20,12,0,0.00,True
+class day,Q,30,20,12,0,0.00,True
+class day,Q,40,20,12,0,0.00,True
+class day,L,120,240,12,0,0.00,True
+class day,L,180,240,12,0,0.00,True
+class day,L,240,240,12,0,0.00,True
+class day,L,480,240,12,0,0.00,True
+"game day, Veo stock",K,1,2,22,0,0.00,True
+"game day, Veo stock",K,2,2,22,0,0.00,True
+"game day, Veo stock",K,3,2,22,0,0.00,True
+"game day, Veo stock",K,4,2,22,0,0.00,True
+"game day, Veo stock",Q,10,20,22,0,0.00,True
+"game day, Veo stock",Q,20,20,22,0,0.00,True
+"game day, Veo stock",Q,30,20,22,0,0.00,True
+"game day, Veo stock",Q,40,20,22,0,0.00,True
+"game day, Veo stock",L,120,240,22,0,0.00,True
+"game day, Veo stock",L,180,240,22,0,0.00,True
+"game day, Veo stock",L,240,240,22,0,0.00,True
+"game day, Veo stock",L,480,240,22,0,0.00,True
+"game day, typical stock",K,1,2,95,59,202.96,True
+"game day, typical stock",K,2,2,95,39,134.16,True
+"game day, typical stock",K,3,2,95,19,65.36,True
+"game day, typical stock",K,4,2,95,0,0.00,True
+"game day, typical stock",Q,10,20,95,59,202.96,True
+"game day, typical stock",Q,20,20,95,39,134.16,True
+"game day, typical stock",Q,30,20,95,19,65.36,True
+"game day, typical stock",Q,40,20,95,0,0.00,True
+"game day, typical stock",L,120,240,95,53,182.32,False
+"game day, typical stock",L,180,240,95,39,134.16,True
+"game day, typical stock",L,240,240,95,39,134.16,True
+"game day, typical stock",L,480,240,95,39,134.16,True
+class day,demand,day,day,12.0,0,0.00,True
+class day,demand,day_mean,day,0,0,0.00,True
+class day,demand,am,day,0,0,0.00,True
